@@ -1,3 +1,4 @@
+#EXTM3U
 #EXTINF:-1 tvg-id="channell" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/TCM_HD.png" group-title="Group 1",TCM
 http://143.244.60.30/TCM/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM East (Adaptive)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/TCM_2021.svg" group-title="Live Channels",TCM (Turner Classic Movies) East (Adaptive)
